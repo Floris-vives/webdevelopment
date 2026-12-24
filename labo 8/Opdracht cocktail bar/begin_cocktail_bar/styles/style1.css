@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font: 1.2em Verdana, Helvetica, Arial, sans-serif;
+}
+
+#wrapper {
+    width: 95%;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+}
+
+#imgHeader {
+    width: 30%;
+    max-width: 100%;
+    height: auto;
+}
+
+h1,
+h2 {
+    color: #007e7e;
+}
+
+h1 {
+    font-size: 150%;
+}
+
+h2 {
+    font-size: 130%;
+}
+
+#elixirs {
+    float: right;
+    width: 25%;
+    padding: 10px;
+    border: 1px solid #007e7e;
+}
+
+#elixirs img {
+    max-width: 100%;
+    height: auto;
+}
+
+#elixirs h1 {
+    color: #2e4053;
+}
+
+#elixirs h2:nth-of-type(1) {
+    color: #c0392b;
+}
+
+#elixirs h2:nth-of-type(2) {
+    color: #b9770e;
+}
+
+#elixirs h2:nth-of-type(3) {
+    color: #6c3483;
+}
+
+#elixirs a:hover,
+#elixirs a:focus-visible {
+    color: #fff;
+    background-color: #8b4513;
+}
+
+#content {
+    float: left;
+    width: 70%;
+}
+
+#guarantee {
+    margin: 30px;
+    padding: 20px;
+    border: 2px dotted #fff;
+    color: #444;
+    background-color: #a7cece;
+}
+
+footer {
+    clear: both;
+    padding: 10px 0;
+    font-size: 0.5em;
+    text-align: center;
+}
